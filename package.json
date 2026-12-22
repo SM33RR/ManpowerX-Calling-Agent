@@ -1,0 +1,25 @@
+{
+  "name": "exam-call-automation",
+  "version": "1.0.0",
+  "description": "Automates outbound reminder calls to exam staff via Twilio Voice, sourced from a scraped manpowerX.co.in portal.",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "scrape": "node scraper.js",
+    "call": "node triggerCalls.js",
+    "retry": "node retryScheduler.js",
+    "run-all": "node index.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.9",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mongoose": "^8.5.1",
+    "playwright": "^1.49.1",
+    "twilio": "^5.3.7"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
